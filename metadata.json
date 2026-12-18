@@ -1,0 +1,6 @@
+{
+  "name": "CoolVu Architectural Window Film",
+  "description": "Architectural window film and surface finishes for luxury residences and commercial properties across Central NJ, South NJ, and the Philadelphia suburbs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
